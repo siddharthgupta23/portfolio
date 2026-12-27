@@ -33,7 +33,7 @@ export function Hero() {
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
           <Button asChild size="lg">
-            <a href="https://drive.google.com/file/d/1eYNNk6tlRRO8FWHTuJuN8Zb_t4KJ2zPK/view" download>
+            <a href="https://drive.google.com/file/d/1LF69WFhlfeotptn5TIwWK_4oxNakRn3y/view?usp=sharing" download>
               <Download className="mr-2 h-4 w-4" />
               Download Resume
             </a>
