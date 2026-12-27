@@ -25,7 +25,7 @@ const projectsData = [
     stack: ["MongoDB", "Express.js", "React.js", "Node.js", "REST API"],
     description:
       "MERN stack portal with role-based auth, dynamic dashboards, and internship tracking.",
-    github: "https://placement-and-internship-project-os.vercel.app/",
+    github: "https://placement-and-internship-projectt-7.vercel.app/",
   },
   {
     title: "Food Delivery Platform",
